@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>词语编年史 · 《咬文嚼字》年度十大流行语 2016—2026</title>
+<meta name="description" content="十一年，一百一十个词，与它们的出处。《咬文嚼字》年度十大流行语 2016—2026 编年长卷、词条总库与来源索引。">
+<style>
+:root{
+  --bg:#0d1014; --bg2:#12161c; --panel:#161b22; --panel2:#1b212a;
+  --fg:#f0ece2; --fg2:#c9c4b8; --mut:#8b8d92; --line:#2a303a;
+  --red:#d1533c; --red2:#e8735c; --gold:#c8a45c; --jade:#79a99b;
+  --serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","WenQuanYi Micro Hei",sans-serif;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+}
+html{scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);-webkit-font-smoothing:antialiased;line-height:1.75;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);
+  background-size:46px 46px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(900px 520px at 12% -8%,rgba(209,83,60,.16),transparent 70%),radial-gradient(760px 520px at 92% 8%,rgba(200,164,92,.09),transparent 70%)}
+body.light{--bg:#f4f0e7;--bg2:#eee9de;--panel:#fbf8f1;--panel2:#f2ede2;--fg:#22252a;--fg2:#4a4e55;--mut:#7a7b7c;--line:#d9d2c3;--red:#b23f2b;--red2:#c4523c;--gold:#9a7a32;--jade:#4c8575}
+body.light::before{background-image:linear-gradient(rgba(0,0,0,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.028) 1px,transparent 1px)}
+body.light::after{background:radial-gradient(900px 520px at 12% -8%,rgba(178,63,43,.09),transparent 70%),radial-gradient(760px 520px at 92% 8%,rgba(154,122,50,.09),transparent 70%)}
+.wrap{width:min(1240px,92vw);margin:0 auto;position:relative;z-index:1}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+::selection{background:var(--red);color:#fff}
+
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:60;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  background:var(--bg);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:26px;height:62px}
+.brand{font-family:var(--serif);font-size:19px;letter-spacing:.16em;white-space:nowrap}
+.brand i{display:inline-block;width:8px;height:8px;background:var(--red);border-radius:1px;margin-right:10px;transform:rotate(45deg)}
+.nav-links{display:flex;gap:22px;margin-left:auto;font-size:13px;color:var(--fg2);white-space:nowrap;overflow-x:auto;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{position:relative;padding:6px 0;transition:color .2s}
+.nav-links a:hover,.nav-links a.on{color:var(--fg)}
+.nav-links a.on::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--red)}
+.nav-year{font-family:var(--mono);font-size:12px;color:var(--gold);border:1px solid var(--line);padding:5px 10px;white-space:nowrap}
+.tbtn{border:1px solid var(--line);background:transparent;color:var(--fg2);padding:6px 11px;font-size:12px;white-space:nowrap;transition:.2s}
+.tbtn:hover{border-color:var(--gold);color:var(--gold)}
+
+/* ---------- hero ---------- */
+.hero{padding:110px 0 74px;position:relative}
+.hero-tag{font-family:var(--mono);font-size:11px;letter-spacing:.34em;color:var(--gold);text-transform:uppercase}
+.hero h1{font-family:var(--serif);font-size:clamp(58px,10.5vw,140px);line-height:1.04;margin:18px 0 0;letter-spacing:.06em;font-weight:600}
+.hero h1 span{color:var(--red)}
+.hero-en{font-family:var(--mono);font-size:clamp(10px,1.3vw,13px);letter-spacing:.42em;color:var(--mut);margin-top:14px;text-transform:uppercase}
+.hero-sub{font-family:var(--serif);font-size:clamp(18px,2.2vw,26px);color:var(--fg2);margin-top:38px;letter-spacing:.05em}
+.hero-desc{max-width:660px;color:var(--mut);font-size:14px;margin-top:16px}
+.hero-nums{display:flex;gap:clamp(28px,6vw,86px);margin-top:56px;flex-wrap:wrap}
+.hnum b{font-family:var(--serif);font-size:clamp(38px,5vw,66px);line-height:1;color:var(--fg);font-weight:600}
+.hnum em{font-family:var(--serif);font-size:20px;color:var(--red);font-style:normal;margin-left:6px}
+.hnum small{display:block;font-size:12px;letter-spacing:.2em;color:var(--mut);margin-top:12px}
+.scroll-hint{display:inline-flex;align-items:center;gap:12px;margin-top:64px;font-size:12px;letter-spacing:.2em;color:var(--mut)}
+.scroll-hint::after{content:"";width:1px;height:46px;background:linear-gradient(var(--red),transparent);animation:drop 1.8s ease-in-out infinite}
+@keyframes drop{0%,100%{opacity:.3;transform:scaleY(.6)}50%{opacity:1;transform:scaleY(1)}}
+
+/* ---------- year rail ---------- */
+.rail{position:sticky;top:62px;z-index:40;background:var(--bg);background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rail-in{display:flex;align-items:stretch;overflow-x:auto;scrollbar-width:none;position:relative}
+.rail-in::-webkit-scrollbar{display:none}
+.rail button{flex:1 0 auto;min-width:88px;background:transparent;border:0;border-right:1px solid var(--line);color:var(--mut);font-family:var(--mono);font-size:13px;padding:14px 8px;position:relative;transition:.25s}
+.rail button:last-child{border-right:0}
+.rail button:hover{color:var(--fg2)}
+.rail button.on{color:var(--red2);background:color-mix(in srgb,var(--red) 8%,transparent)}
+.rail button.on::after{content:"";position:absolute;bottom:0;left:18%;right:18%;height:2px;background:var(--red)}
+
+/* ---------- section ---------- */
+section{padding:96px 0 24px;scroll-margin-top:132px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:40px;flex-wrap:wrap}
+.sec-no{font-family:var(--mono);font-size:12px;color:var(--red);letter-spacing:.2em}
+.sec-head h2{font-family:var(--serif);font-size:clamp(28px,4vw,44px);margin:8px 0 0;letter-spacing:.1em;font-weight:600}
+.sec-head .en{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--mut);text-transform:uppercase}
+.sec-head p{color:var(--mut);font-size:13.5px;max-width:560px;margin:0}
+
+/* ---------- chapter ---------- */
+.chapter{padding:56px 0 34px;border-bottom:1px dashed var(--line);scroll-margin-top:140px;position:relative}
+.chapter:last-child{border-bottom:0}
+.year-watermark{position:absolute;right:0;top:14px;font-family:var(--serif);font-size:clamp(90px,15vw,210px);line-height:1;color:var(--fg);opacity:.035;pointer-events:none;font-weight:600;letter-spacing:-.04em}
+.ch-top{display:grid;grid-template-columns:212px 1fr;gap:38px;align-items:start}
+.ch-year{font-family:var(--serif);font-size:clamp(48px,6vw,84px);line-height:1;font-weight:600;letter-spacing:.02em}
+.ch-year small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.24em;color:var(--gold);margin-top:14px;font-weight:400}
+.ch-meta{font-size:12px;color:var(--mut);margin-top:18px;border-top:1px solid var(--line);padding-top:14px;max-width:196px}
+.lead{border-left:2px solid var(--red);padding:4px 0 4px 24px;margin:0 0 26px}
+.lead .lab{font-family:var(--mono);font-size:10px;letter-spacing:.24em;color:var(--red);display:block;margin-bottom:10px}
+.lead q{font-family:var(--serif);font-size:clamp(19px,2.6vw,30px);line-height:1.6;quotes:"「" "」";color:var(--fg)}
+.lead .from{display:block;font-size:12px;color:var(--mut);margin-top:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);padding:20px 20px 18px;position:relative;cursor:pointer;transition:transform .28s,border-color .28s,background .28s;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--red);transform:scaleY(0);transform-origin:top;transition:transform .28s}
+.card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--red) 55%,var(--line));background:var(--panel2)}
+.card:hover::before{transform:scaleY(1)}
+.card .no{font-family:var(--mono);font-size:11px;color:var(--gold);letter-spacing:.12em}
+.card .t{font-family:var(--serif);font-size:23px;line-height:1.4;margin:9px 0 10px;word-break:break-word;font-weight:600}
+.card .d{font-size:12.5px;color:var(--fg2);line-height:1.8;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.card .q{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:12px;color:var(--mut);display:flex;gap:8px;align-items:flex-start}
+.card .k{flex:0 0 auto;font-size:10px;letter-spacing:.08em;color:var(--red);border:1px solid color-mix(in srgb,var(--red) 45%,transparent);padding:1px 5px;margin-top:2px}
+.card .more{font-size:11px;color:var(--gold);margin-left:auto;white-space:nowrap;opacity:0;transition:.28s}
+.card:hover .more{opacity:1}
+
+/* ---------- corpus ---------- */
+.tools{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:22px}
+.search{flex:1 1 300px;position:relative}
+.search input{width:100%;background:var(--panel);border:1px solid var(--line);color:var(--fg);padding:13px 42px 13px 16px;font-size:14px;outline:none;transition:.2s;font-family:inherit}
+.search input:focus{border-color:var(--red)}
+.search input::placeholder{color:var(--mut)}
+.search .slash{position:absolute;right:14px;top:50%;transform:translateY(-50%);font-family:var(--mono);font-size:11px;color:var(--mut);border:1px solid var(--line);padding:1px 7px}
+.chips{display:flex;gap:7px;flex-wrap:wrap}
+.chip{background:transparent;border:1px solid var(--line);color:var(--mut);padding:7px 12px;font-size:12px;font-family:var(--mono);transition:.2s}
+.chip:hover{color:var(--fg);border-color:var(--fg2)}
+.chip.on{background:var(--red);border-color:var(--red);color:#fff}
+.result-bar{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--mut);margin:6px 0 18px;font-family:var(--mono)}
+.result-bar b{color:var(--red2);font-size:15px}
+.rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:10px}
+.row{display:flex;gap:14px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);padding:14px 16px;cursor:pointer;transition:.22s}
+.row:hover{border-color:var(--red);transform:translateX(3px)}
+.row .ry{font-family:var(--mono);font-size:11px;color:var(--gold);padding-top:4px;flex:0 0 auto}
+.row .rt{font-family:var(--serif);font-size:17px;line-height:1.5;font-weight:600}
+.row .rd{font-size:11.5px;color:var(--mut);line-height:1.7;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:4px}
+.empty{grid-column:1/-1;text-align:center;padding:60px 0;color:var(--mut);font-family:var(--serif);font-size:18px}
+mark{background:color-mix(in srgb,var(--gold) 32%,transparent);color:var(--fg);padding:0 2px}
+
+/* ---------- star map ---------- */
+.mapnote{font-size:12px;color:var(--mut);margin-bottom:22px}
+.wordmap{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.wcol{border-top:1px solid var(--line);padding-top:14px}
+.wcol h4{font-family:var(--mono);font-size:12px;color:var(--gold);margin:0 0 12px;letter-spacing:.1em;font-weight:400}
+.wcol .wy{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.wy span{cursor:pointer;color:var(--fg2);line-height:1.5;transition:.2s;font-family:var(--serif)}
+.wy span:hover,.wy span.dim{color:var(--red2)}
+.wcol.active .wy span{color:var(--fg)}
+.wcol.active h4{color:var(--red2)}
+
+/* ---------- insights ---------- */
+.igrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:46px}
+.icard{background:var(--panel);border:1px solid var(--line);padding:22px;position:relative}
+.icard b{font-family:var(--serif);font-size:44px;line-height:1;font-weight:600;color:var(--fg)}
+.icard b i{font-style:normal;font-size:16px;color:var(--red);margin-left:4px}
+.icard p{font-size:12.5px;color:var(--fg2);margin:12px 0 0}
+.icard small{display:block;font-size:11px;color:var(--mut);margin-top:8px}
+.chart{background:var(--panel);border:1px solid var(--line);padding:28px 26px 20px}
+.chart h3{font-family:var(--serif);font-size:20px;margin:0 0 6px;font-weight:600}
+.chart .cap{font-size:12px;color:var(--mut);margin-bottom:30px}
+.bars{display:flex;align-items:flex-end;gap:clamp(6px,2vw,22px);height:190px;border-bottom:1px solid var(--line);padding-bottom:0}
+.bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;position:relative}
+.bar .v{font-family:var(--mono);font-size:11px;color:var(--gold);margin-bottom:7px}
+.bar .b{width:100%;max-width:54px;background:linear-gradient(180deg,var(--red),color-mix(in srgb,var(--red) 32%,var(--panel)));min-height:2px;transition:height .8s cubic-bezier(.2,.8,.2,1)}
+.bar:hover .b{background:var(--gold)}
+.bar .y{font-family:var(--mono);font-size:10px;color:var(--mut);margin-top:10px}
+.longest{margin-top:26px;border-left:2px solid var(--gold);padding:6px 0 6px 20px}
+.longest .lab{font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:var(--gold);display:block}
+.longest p{font-family:var(--serif);font-size:clamp(17px,2.2vw,24px);margin:8px 0 4px;line-height:1.6}
+.longest small{color:var(--mut);font-size:12px}
+
+/* ---------- sources ---------- */
+.srcgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.src{background:var(--panel);border:1px solid var(--line);padding:20px}
+.src .sy{font-family:var(--serif);font-size:26px;color:var(--gold);font-weight:600}
+.src ul{list-style:none;padding:0;margin:14px 0 0}
+.src li{border-top:1px solid var(--line);padding:11px 0;font-size:12.5px;color:var(--fg2);line-height:1.7}
+.src li:first-child{border-top:0;padding-top:0}
+.src li em{display:block;font-style:normal;font-size:11px;color:var(--mut);font-family:var(--mono);margin-top:5px}
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);margin-top:90px;padding:44px 0 60px;color:var(--mut);font-size:12px}
+.foot-in{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-end}
+.foot-t{font-family:var(--serif);font-size:22px;color:var(--fg2);letter-spacing:.1em}
+.foot-r{text-align:right;line-height:2}
+
+/* ---------- drawer ---------- */
+.mask{position:fixed;inset:0;background:rgba(0,0,0,.62);z-index:80;opacity:0;pointer-events:none;transition:opacity .3s}
+.mask.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(520px,94vw);background:var(--bg2);border-left:1px solid var(--line);z-index:90;transform:translateX(102%);transition:transform .38s cubic-bezier(.2,.8,.2,1);overflow-y:auto;padding:46px 38px 60px}
+.drawer.on{transform:translateX(0)}
+.drawer .close{position:absolute;top:18px;right:22px;background:transparent;border:1px solid var(--line);color:var(--fg2);width:34px;height:34px;font-size:18px;line-height:1}
+.drawer .close:hover{border-color:var(--red);color:var(--red)}
+.dw-no{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--gold)}
+.dw-t{font-family:var(--serif);font-size:clamp(30px,5vw,46px);line-height:1.35;margin:14px 0 6px;font-weight:600;word-break:break-word}
+.dw-sub{font-size:12px;color:var(--mut);font-family:var(--mono)}
+.dw-sec{margin-top:34px}
+.dw-sec h5{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--red);margin:0 0 12px;font-weight:400}
+.dw-sec p{font-size:14px;color:var(--fg2);line-height:1.95;margin:0}
+.dw-line{border-left:2px solid var(--line);padding:9px 0 9px 16px;margin-bottom:8px;font-family:var(--serif);font-size:16px;line-height:1.7}
+.dw-line .k{font-family:var(--mono);font-size:10px;color:var(--red);border:1px solid color-mix(in srgb,var(--red) 45%,transparent);padding:1px 5px;margin-right:10px;vertical-align:2px}
+.dw-src{margin-top:36px;border-top:1px solid var(--line);padding-top:18px;font-size:12px;color:var(--mut);line-height:1.9}
+.dw-nav{display:flex;justify-content:space-between;gap:12px;margin-top:36px}
+.dw-nav button{background:transparent;border:1px solid var(--line);color:var(--fg2);padding:9px 14px;font-size:12px;flex:1}
+.dw-nav button:hover{border-color:var(--gold);color:var(--gold)}
+.dw-nav button:disabled{opacity:.3;cursor:default}
+
+.topbtn{position:fixed;right:26px;bottom:26px;z-index:50;width:42px;height:42px;border:1px solid var(--line);background:var(--panel);color:var(--fg2);font-size:16px;opacity:0;pointer-events:none;transition:.3s}
+.topbtn.on{opacity:1;pointer-events:auto}
+.topbtn:hover{border-color:var(--red);color:var(--red)}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+@media (max-width:860px){
+ .nav-links{display:none}.nav-in{gap:12px}
+ .hero{padding:76px 0 54px}section{padding:70px 0 16px}
+ .ch-top{grid-template-columns:1fr;gap:16px}.ch-meta{max-width:none}
+ .year-watermark{font-size:120px;top:auto;bottom:20px}
+ .drawer{padding:40px 26px 60px}
+ .bars{gap:6px}.bar .y{font-size:9px}
+}
+</style>
+</head>
+<body>
+<header class="nav">
+ <div class="wrap nav-in">
+  <div class="brand"><i></i>词语编年史</div>
+  <nav class="nav-links" id="navlinks">
+   <a href="#chronicle">编年长卷</a><a href="#corpus">词条总库</a><a href="#starmap">词语星图</a><a href="#insights">切片观察</a><a href="#sources">来源索引</a>
+  </nav>
+  <div class="nav-year" id="navYear">2016—2026</div>
+  <button class="tbtn" id="themeBtn" type="button">纸色</button>
+ </div>
+</header>
+
+<div class="hero">
+ <div class="wrap">
+  <div class="hero-tag">Yao Wen Jiao Zi · Annual Buzzwords</div>
+  <h1>词语<span>编年史</span></h1>
+  <div class="hero-en">A Chronicle of Chinese Buzzwords · 2016—2026</div>
+  <div class="hero-sub">十一年，一百一十个词，与它们的出处。</div>
+  <p class="hero-desc">词表与顺序严格取自《咬文嚼字》编辑部历年发布的「十大流行语」；每条附一句简单解释，以及公开报道中出现过的原句或官方释义用例，并逐项标注来源。可按年份翻阅，也可逐词检索。</p>
+  <div class="hero-nums">
+   <div class="hnum"><b data-count="11">0</b><em>个年度</em><small>ANNUAL LISTS</small></div>
+   <div class="hnum"><b data-count="110">0</b><em>条词条</em><small>OFFICIAL ENTRIES</small></div>
+   <div class="hnum"><b style="font-size:clamp(28px,3.6vw,50px)">2016—2026</b><small>TIME SPAN</small></div>
+  </div>
+  <div class="scroll-hint">向下翻阅长卷</div>
+ </div>
+</div>
+
+<div class="rail"><div class="wrap rail-in" id="rail"></div></div>
+
+<main class="wrap">
+ <section id="chronicle">
+  <div class="sec-head reveal">
+   <div><div class="sec-no">01 / ANNUAL LIST</div><h2>编年长卷</h2></div>
+   <p>按年份翻阅当年榜单，顺序为官方发布顺序。点击任意词条，查看完整档案与依据来源。</p>
+  </div>
+  <div id="chapters"></div>
+ </section>
+
+ <section id="corpus">
+  <div class="sec-head reveal">
+   <div><div class="sec-no">02 / CORPUS</div><h2>词条总库</h2></div>
+   <p>110 条官方词表全量可检索。按年份筛选，或直接搜索词形、释义与例句。</p>
+  </div>
+  <div class="tools reveal">
+   <div class="search"><input id="q" type="search" placeholder="搜索词形、释义或例句…" autocomplete="off"><span class="slash">/</span></div>
+   <div class="chips" id="chips"></div>
+  </div>
+  <div class="result-bar"><span>当前显示 <b id="cnt">110</b> 条</span><span id="hint">按 / 快速检索</span></div>
+  <div class="rows" id="rows"></div>
+ </section>
+
+ <section id="starmap">
+  <div class="sec-head reveal">
+   <div><div class="sec-no">03 / WORD ATLAS</div><h2>词语星图</h2></div>
+   <p>一百一十个词形依年份排布。悬停呼应同年度，点击展开词条档案。</p>
+  </div>
+  <p class="mapnote">字号依词形长短排布，不表示权重；每一列为该年度的十条词形。</p>
+  <div class="wordmap" id="wordmap"></div>
+ </section>
+
+ <section id="insights">
+  <div class="sec-head reveal">
+   <div><div class="sec-no">04 / CLOSE READING</div><h2>切片观察</h2></div>
+   <p>下列数字均据本页收录词条文本逐条计数。</p>
+  </div>
+  <div class="igrid reveal" id="icards"></div>
+  <div class="chart reveal">
+   <h3>每年含「原句」的词条数</h3>
+   <div class="cap">纵轴为词条数；「原句」指报道明确引用的当事人原话、走红原句或文件原句。</div>
+   <div class="bars" id="bars"></div>
+  </div>
+  <div class="longest reveal">
+   <span class="lab">词形最长的一条 · 19 字</span>
+   <p id="longestText"></p>
+   <small>按词形字符数计，含标点。</small>
+  </div>
+ </section>
+
+ <section id="sources">
+  <div class="sec-head reveal">
+   <div><div class="sec-no">05 / SOURCES</div><h2>来源索引</h2></div>
+   <p>逐年列出整理所依据的官方发布稿或权威媒体转载。</p>
+  </div>
+  <div class="srcgrid reveal" id="srcgrid"></div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap foot-in">
+  <div><div class="foot-t">词语编年史</div>词表与榜单归属《咬文嚼字》编辑部 · 解释与例句据来源页面转述或引用</div>
+  <div class="foot-r">A CHRONICLE OF CHINESE BUZZWORDS<br>上海交通大学 · 数字人文 · 2026</div>
+ </div>
+</footer>
+
+<div class="mask" id="mask"></div>
+<aside class="drawer" id="drawer" aria-label="词条档案"><button class="close" id="closeBtn" type="button" aria-label="关闭">×</button><div id="dwBody"></div></aside>
+<button class="topbtn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+"use strict";
+const DATA=[{"y":2016,"n":1,"t":"洪荒之力","d":"形容超乎想象的巨大能量。源自 2016 年 8 月傅园慧里约奥运会赛后采访。","l":[["原句","我已经用尽洪荒之力啦"]],"s":"中国作家网 / 文汇报"},{"y":2016,"n":2,"t":"吃瓜群众","d":"不发言只围观的普通网民；后扩大为对某议题不了解或有意保持沉默的围观者。","l":[["用例","吃瓜群众"]],"s":"中国作家网 / 文汇报"},{"y":2016,"n":3,"t":"工匠精神","d":"本指手艺工人对产品精雕细琢、追求极致的理念，后扩展到任何行业「精益求精，力求完美」的精神。","l":[["原句","培育精益求精的「工匠精神」"]],"s":"中国作家网 / 文汇报"},{"y":2016,"n":4,"t":"小目标","d":"走红后与本义相反，指普通人难以达到的「大目标」，含娱乐与自嘲意味。","l":[["原句","最好先定一个能达到的小目标，比如我先挣它 1 个亿"]],"s":"中国作家网 / 文汇报"},{"y":2016,"n":5,"t":"友谊的小船说翻就翻","d":"源自 2016 年 3 月画师「喃东尼」的微博漫画《友谊的小船说翻就翻》，意思是朋友之间的友谊很脆弱、随时都有打碎的可能；网民纷纷配上新文字，掀起一场「翻船体」造句大赛。","l":[["用例","友谊的小船，说翻就翻"]],"s":"中国作家网 / 文汇报"},{"y":2016,"n":6,"t":"一言不合就xx","d":"「一言不合」本义为一句话说得不投机；这一流行语如今使用已经泛化，更多地表示「任性」「动不动」，词尾可替换，如「老师一言不合就表扬学生」。","l":[["用例","一言不合就 XX"]],"s":"中国作家网 / 文汇报"},{"y":2016,"n":7,"t":"供给侧","d":"经济领域「供给侧」相关表述的缩略；2016 年十大流行语之一。","l":[["用例","供给侧"]],"s":"中国作家网 / 文汇报"},{"y":2016,"n":8,"t":"葛优躺","d":"图片源自情景剧《我爱我家》，葛优饰演的「二混子」像一摊烂泥瘫坐在沙发上；2016 年 7 月「葛优躺」表情包走红，网民便把极其懒散的瘫坐姿势称作「葛优躺」。","l":[["用例","葛优躺"]],"s":"中国作家网 / 文汇报"},{"y":2016,"n":9,"t":"套路","d":"汉语中本有「套路」一词，指编制成套的武术动作，也指成系统的技术、方式、方法；2016 年网络流行语中翻出新意，泛指经过精心编制、用来迷惑人的说法或做法，甚至诡计、陷阱。","l":[["用例","套路"]],"s":"中国作家网 / 文汇报"},{"y":2016,"n":10,"t":"蓝瘦，香菇","d":"「难受，想哭」的方言空耳，2016 年由一段素人自拍视频走红。","l":[["原句","蓝瘦，香菇"]],"s":"中国作家网 / 文汇报"},{"y":2017,"n":1,"t":"不忘初心","d":"即不忘本意、不忘初衷。2017 年「不忘初心，牢记使命」成为党的十九大主题关键词，由此迅速流行开来，广泛用于各行各业中。","l":[["原句","不忘初心，方得始终"]],"s":"央广网 / 光明融媒"},{"y":2017,"n":2,"t":"砥砺奋进","d":"砥砺，本义为磨刀石，引申指磨炼；砥砺奋进，即在磨炼中奋勇前进。2017 年各地开展以「砥砺奋进的五年」为主题的宣传活动后，迅速流行于各类媒体。","l":[["用例","砥砺奋进"]],"s":"央广网 / 光明融媒"},{"y":2017,"n":3,"t":"共享","d":"义为共同享有、共同享用。共享单车解决了从住宅到公交站台、地铁的「最后一公里」问题，「共享充电宝」「共享雨伞」等相继出现，成为互联网与移动支付技术成熟条件下的新经济模式。","l":[["用例","共享"]],"s":"央广网 / 光明融媒"},{"y":2017,"n":4,"t":"有温度","d":"意思是让人感受到热度、暖意，含义由物理层面扩展到人文层面；其流行反映了人们对城市化建设中的人性化要求。","l":[["用例","有温度"]],"s":"央广网 / 光明融媒"},{"y":2017,"n":5,"t":"流量","d":"本义是单位时间内通过河、渠、管道或道路的流体、车辆、人员数量；互联网时代也指网站访问量及手机上网所耗字节数，娱乐圈借以形容粉丝多、人气高、影响广、商业价值大的明星。","l":[["用例","流量"]],"s":"央广网 / 光明融媒"},{"y":2017,"n":6,"t":"可能XXX假XXX","d":"句式由调侃期末考试成绩不理想的表情包衍生并传遍社交平台；「假」不指不真实、伪造，而是指使用效果不佳、违反常理、不合预期，是一种主观感受。","l":[["用例","可能 XXX 假 XXX"]],"s":"央广网 / 光明融媒"},{"y":2017,"n":7,"t":"油腻","d":"本指「含油过多」；2017 年因一条谈「中年男性去油腻步骤」的微博引爆网络，后扩大为油腔滑调、世故圆滑、不修边幅等。","l":[["原句","中年男性去油腻步骤"]],"s":"央广网 / 光明融媒"},{"y":2017,"n":8,"t":"尬","d":"由「尬舞」等词独立出来的流行用法，义同「尴尬」。","l":[["用例","尬聊"]],"s":"央广网 / 光明融媒"},{"y":2017,"n":9,"t":"怼","d":"读 duì，本义为怨恨；在河南方言中表示收拾、冲撞，后用来表示故意找茬、反抗、反对，又衍生出「比拼」「竞争」义。","l":[["用例","怼"]],"s":"央广网 / 光明融媒"},{"y":2017,"n":10,"t":"打call","d":"源自演唱会现场观众跟随音乐挥动荧光棒与台上互动，进入我国后扩大为表达对某人、某事、某物的支持和赞成。","l":[["用例","打 call"]],"s":"央广网 / 光明融媒"},{"y":2018,"n":1,"t":"命运共同体","d":"在相同条件下结成的命运攸关的集体，源自「人类命运共同体」。","l":[["原句","构建「人类命运共同体」"]],"s":"株洲日报"},{"y":2018,"n":2,"t":"锦鲤","d":"本是一种高档观赏鱼。2018 年支付宝「中国锦鲤」抽奖引发转发锦鲤图像祈愿的热潮，「锦鲤」成为「好运」的象征，后泛指在小概率事件中运气极佳的人。","l":[["用例","锦鲤"]],"s":"株洲日报"},{"y":2018,"n":3,"t":"店小二","d":"原指旧时茶馆、酒肆、旅店负责接待顾客的伙计；后演化出新义，指推进经济发展、为企业提供周到服务的政府部门及领导干部。","l":[["原句","政府部门、领导干部要当好服务企业、服务基层的「店小二」"]],"s":"株洲日报"},{"y":2018,"n":4,"t":"教科书式","d":"源自 2018 年 5 月上海民警街头执法视频被网民称为「教科书式执法」，用来指规范的、典范的、标准的。","l":[["原句","教科书式执法"]],"s":"株洲日报"},{"y":2018,"n":5,"t":"官宣","d":"应是从「官网」「官微」衍生而来，义为「官方宣布」；其「官方」指某种权利的拥有方，把个人、机构等非官方行为称为「官方」，也有强调权威性、可靠性的意味。","l":[["用例","官宣"]],"s":"株洲日报"},{"y":2018,"n":6,"t":"确认过眼神","d":"出自林俊杰《醉赤壁》歌词，走红后仅表示「确认过」「甄别过」，与眼神不一定有关。","l":[["原句","确认过眼神，我遇上对的人"]],"s":"株洲日报"},{"y":2018,"n":7,"t":"退群","d":"群，指在微信、QQ 等社交平台建立的、供一定数量人群交流的小组；退群即退出某个交流小组，后含义引申、使用范围扩大，也指退出某一群体。","l":[["用例","退群"]],"s":"株洲日报"},{"y":2018,"n":8,"t":"佛系","d":"外来词，源自 2014 年日本某杂志介绍的「佛系男子」；义指不争不抢、不求输赢、不苛求、不在乎、不计较、看淡一切、随遇而安的生活态度。","l":[["用例","佛系"]],"s":"株洲日报"},{"y":2018,"n":9,"t":"巨婴","d":"本指体形巨大的婴儿；近年用来指心理滞留在婴儿阶段的成年人。这类人以自我为中心、缺乏规则意识，一旦出现超乎自己预期的情况，就会情绪失控、产生过激的非理性行为。","l":[["用例","巨婴"]],"s":"株洲日报"},{"y":2018,"n":10,"t":"杠精","d":"杠，即抬杠；精，即精通。指「抬杠成瘾」的人，这种人往往不问真相、不求是非，为反对而反对、为争论而争论。","l":[["用例","杠精"]],"s":"株洲日报"},{"y":2019,"n":1,"t":"文明互鉴","d":"互鉴即相互借鉴；指世界上不同文明之间加强交流、相互借鉴。","l":[["原句","文明因交流而多彩，文明因互鉴而丰富"]],"s":"中国作家网"},{"y":2019,"n":2,"t":"区块链","d":"信息技术领域术语，本质是一个共享数据库，数据具有「不可伪造」「全程留痕」「可以追溯」「公开透明」「集体维护」等特征。","l":[["原句","把区块链作为核心技术自主创新的重要突破口"]],"s":"中国作家网"},{"y":2019,"n":3,"t":"硬核","d":"译自英语 hardcore，原指力量感强、节奏激烈的说唱音乐风格；后引申为「很厉害」「很彪悍」「很刚硬」。","l":[["用例","硬核科幻"]],"s":"中国作家网"},{"y":2019,"n":4,"t":"融梗","d":"梗来源于「哏」，本指艺术作品中的笑点，也指情节、片段及创意；融梗即把别人精彩的创意融合进自己的作品中。","l":[["用例","融梗"]],"s":"中国作家网"},{"y":2019,"n":5,"t":"××千万条，××第一条","d":"源自电影《流浪地球》反复出现的安全提示语「道路千万条，安全第一条。行车不规范，亲人两行泪」；随后使用范围扩大，衍生出通用造句格式，如「健康千万条，睡眠第一条」。","l":[["用例","××千万条，××第一条"]],"s":"中国作家网"},{"y":2019,"n":6,"t":"柠檬精","d":"字面意思是「柠檬成精」，柠檬味酸，与嫉妒他人时「心中酸溜溜」的感觉相合；最初用在他人身上嘲讽其嫉妒，近来贬义色彩淡化，也用于自嘲、表达对他人的羡慕。","l":[["用例","柠檬精"]],"s":"中国作家网"},{"y":2019,"n":7,"t":"996","d":"指一种工作制度：早上 9 点上班，晚上 9 点下班，每周工作 6 天，常出现在互联网等高科技公司；2019 年因程序员公开抵制及相关争议引发社会广泛讨论。","l":[["用例","996"]],"s":"中国作家网"},{"y":2019,"n":8,"t":"我太难/南了","d":"「我太难了」出自快手视频网站上的一个「土味视频」，主播扶额诉说压力；随后出现以麻将牌「南风」代「难」的表情包，也说成「我太南了」。其流行是普通网民希望释放生活压力的心理表现。","l":[["用例","我太难 / 南了"]],"s":"中国作家网"},{"y":2019,"n":9,"t":"我不要你觉得，我要我觉得","d":"出自 2019 年暑期热播的综艺节目《中餐厅》，是「店长」黄晓明的经典台词，将盲目自信及独断专行表现得淋漓尽致；其流行反映了人们对霸道、蛮横人格的嘲笑和反感。","l":[["原句","我不要你觉得，我要我觉得"]],"s":"中国作家网"},{"y":2019,"n":10,"t":"霸凌主义","d":"霸凌，音译自英语「bully」，指横行霸道、恃强凌弱；霸凌主义，指用「霸凌」的方式处理国与国之间的矛盾，是一个引起世界各国人民关注的国际热词。","l":[["用例","霸凌主义"]],"s":"中国作家网"},{"y":2020,"n":1,"t":"人民至上，生命至上","d":"体现「以人民为中心」的价值追求，抗疫取得重大战略成果的根本指导准则。","l":[["用例","人民至上，生命至上"]],"s":"人民日报客户端"},{"y":2020,"n":2,"t":"逆行者","d":"2020 年对新冠疫情阻击战中涌现出的先进个人和集体的称呼。","l":[["用例","逆行者"]],"s":"人民日报客户端"},{"y":2020,"n":3,"t":"飒","d":"本用以描写风声；现在流行的「飒」特指帅气利落、潇洒清爽，多用于女性。","l":[["用例","飒"]],"s":"人民日报客户端"},{"y":2020,"n":4,"t":"后浪","d":"2020 年五四青年节前夕，短视频《后浪》成为舆论焦点，词由此流行。","l":[["原句","《后浪》"]],"s":"人民日报客户端"},{"y":2020,"n":5,"t":"神兽","d":"2020 年上半年受疫情影响中小学延期开学，「神兽」成为居家上网课孩子的代称。","l":[["用例","神兽"]],"s":"人民日报客户端"},{"y":2020,"n":6,"t":"直播带货","d":"通过互联网平台使用直播技术进行线上展示、导购、销售的新型商品交易形式，是「新一代电子商务模式」。","l":[["用例","直播带货"]],"s":"人民日报客户端"},{"y":2020,"n":7,"t":"双循环","d":"2020 年 5 月中共中央政治局常委会会议提出「构建国内国际双循环相互促进的新发展格局」，党的十九届五中全会再次提出「以国内大循环为主体、国内国际双循环相互促进」，此后走进大众视野、成为社会广泛关注的「热词」。","l":[["用例","双循环"]],"s":"人民日报客户端"},{"y":2020,"n":8,"t":"打工人","d":"流传中适用范围扩大，几乎成了各行各业劳动者的统称。","l":[["用例","打工人"]],"s":"人民日报客户端"},{"y":2020,"n":9,"t":"内卷","d":"从大学生群体中「出圈」，各行各业内部的非理性竞争都以「内卷」称之。","l":[["用例","内卷"]],"s":"人民日报客户端"},{"y":2020,"n":10,"t":"凡尔赛文学","d":"一种「以低调的方式进行炫耀」的话语模式，先抑后扬、明贬暗褒、自说自话，假装用苦恼的口吻炫耀自己。","l":[["用例","凡尔赛文学"]],"s":"人民日报客户端"},{"y":2021,"n":1,"t":"百年未有之大变局","d":"2017 年 12 月习近平总书记在一次讲话中提出，此后在重要会议和场合多次提及。","l":[["原句","放眼世界，我们面对的是百年未有之大变局"]],"s":"咬文嚼字（官方公众号）"},{"y":2021,"n":2,"t":"小康","d":"党的十八大明确「全面建成小康社会」目标，2021 年建党百年庆祝大会上宣告已全面建成小康社会。","l":[["原句","小康不小康，关键看老乡"]],"s":"咬文嚼字（官方公众号）"},{"y":2021,"n":3,"t":"赶考","d":"中华人民共和国成立前夕，党中央从西柏坡动身前往北京时毛泽东同志所说，后用于「走好新的赶考之路」。","l":[["原句","今天是进京赶考的日子"]],"s":"咬文嚼字（官方公众号）"},{"y":2021,"n":4,"t":"双减","d":"「减轻义务教育阶段学生作业负担和校外培训负担」的简称，2021 年 5 月中央深改委第十九次会议审议通过相关意见。","l":[["用例","双减"]],"s":"咬文嚼字（官方公众号）"},{"y":2021,"n":5,"t":"碳达峰，碳中和","d":"碳达峰指二氧化碳排放不再增长、达到峰值后开始下降；碳中和指通过植树造林、节能减排等抵消自身排放量，实现「零排放」。","l":[["原句","力争 2030 年前二氧化碳排放达到峰值，努力争取 2060 年前实现碳中和"]],"s":"咬文嚼字（官方公众号）"},{"y":2021,"n":6,"t":"野性消费","d":"2021 年 7 月河南特大洪灾，某国产运动品牌捐赠 5000 万元物资低调赈灾，网友涌入直播间下单，主播劝理性消费，弹幕喊出此句。","l":[["原句","我要野性消费"]],"s":"咬文嚼字（官方公众号）"},{"y":2021,"n":7,"t":"破防","d":"本指突破防御，最初是网游用语；后引申为心理防线被攻破，如今多指内心受到触动后的共鸣与感动。","l":[["原句","这处细节让网友直呼「破防」了"]],"s":"咬文嚼字（官方公众号）"},{"y":2021,"n":8,"t":"鸡娃","d":"「打鸡血」流传至今多用于调侃精神亢奋状态；升学竞争下家长逼迫孩子大量补习，这种养育方式被调侃为「给孩子打鸡血」，简称「鸡娃」。","l":[["原句","给孩子打鸡血"]],"s":"咬文嚼字（官方公众号）"},{"y":2021,"n":9,"t":"躺平","d":"本指平卧，引申指休息；如今多指一种「不作为」「不反抗」「不努力」的生活态度，以此为理念的群体即「躺平族」。","l":[["用例","躺平族"]],"s":"咬文嚼字（官方公众号）"},{"y":2021,"n":10,"t":"元宇宙","d":"前身是「元界」，最早出现在一本科幻小说中，指平行于现实世界的虚拟数字世界；2021 年 10 月底一家网络公司更名「元宇宙」引起广泛关注。","l":[["用例","元宇宙"]],"s":"咬文嚼字（官方公众号）"},{"y":2022,"n":1,"t":"踔厉奋发，勇毅前行","d":"踔厉，意为亢奋昂扬、精神振奋；奋发，意为精神振作、情绪高涨；勇毅前行，义为勇敢坚毅地向前进。在全面建设社会主义现代化国家的实践中成为全社会流行的「热词」。","l":[["用例","踔厉奋发，勇毅前行"]],"s":"中国作家网"},{"y":2022,"n":2,"t":"中国式现代化","d":"中国式即中国样式、中国特色；中国式现代化即有中国特色的现代化，是中国共产党领导的社会主义现代化。","l":[["原句","创造了中国式现代化新道路"]],"s":"中国作家网"},{"y":2022,"n":3,"t":"新赛道","d":"党的二十大报告提出「开辟发展新领域新赛道」，含义进一步演化，可指一切新的起点、新的征程，以及新的努力、新的气象。","l":[["原句","开辟发展新领域新赛道，不断塑造发展新动能新优势"]],"s":"中国作家网"},{"y":2022,"n":4,"t":"大白","d":"指身着白色隔离防护服、投身抗疫前线的医务人员及志愿者。","l":[["用例","大白"]],"s":"中国作家网"},{"y":2022,"n":5,"t":"烟火气","d":"来源于古汉语，本义指「烧煮食物的气味」；时下流行义指生机盎然、充满活力的生活气息。","l":[["原句","烟火气是家人团坐，灯火可亲；烟火气是国泰民丰，岁月安好"]],"s":"中国作家网"},{"y":2022,"n":6,"t":"天花板","d":"本指室内天棚；英语以「天花板」比喻最高限度、上限，传入中文后引申指无法超越的「最高点、顶峰」。","l":[["用例","天花板"]],"s":"中国作家网"},{"y":2022,"n":7,"t":"拿捏","d":"现今流行的「拿捏」常和一个简单手势的表情包一起使用，搭配对象几乎无所不包：可以「拿捏」人表示完全掌握，「拿捏」事表示彻底搞定，也可指对过程设计精准、对结果控制自如。","l":[["用例","拿捏"]],"s":"中国作家网"},{"y":2022,"n":8,"t":"雪糕刺客","d":"「刺客」原指用武器进行暗杀的人，通常行踪隐秘、在目标毫无防备时给予致命一击；天价雪糕包装普通、混迹于低价雪糕中，消费者结账时才发现遭受暗算，仿佛遭遇「刺客」。","l":[["用例","雪糕刺客"]],"s":"中国作家网"},{"y":2022,"n":9,"t":"精神内耗","d":"内耗，本指机器等空耗的能量，引申指无谓消耗的精力、物力；精神内耗则是精神上、心理上无用的消耗，若长期存在有害身心健康。","l":[["用例","精神内耗"]],"s":"中国作家网"},{"y":2022,"n":10,"t":"沉浸式","d":"「沉浸」即浸入水中，引申比喻人处于某种气氛或思想活动中；「沉浸式」指在活动中全情投入，过滤无关知觉，达成融合体验，获得充分的心理愉悦，如「沉浸式阅读」。","l":[["用例","沉浸式"]],"s":"中国作家网"},{"y":2023,"n":1,"t":"新质生产力","d":"代表一种生产力的跃迁，是科技创新发挥主导作用、摆脱传统增长路径、符合高质量发展要求的生产力。","l":[["原句","积极培育未来产业，加快形成新质生产力，增强发展新动能"]],"s":"央广网"},{"y":2023,"n":2,"t":"双向奔赴","d":"2023 年 11 月中美元首旧金山会晤期间，习主席在欢迎宴会演讲中使用，引起强烈共鸣。","l":[["原句","正是人民的双向奔赴，让中美关系一次次从低谷重回正道"]],"s":"央广网"},{"y":2023,"n":3,"t":"人工智能大模型","d":"一系列基于大模型的人工智能应用相继问世，其中 ChatGPT、「文心一言」等已在社会生产、生活方面产生广泛影响。","l":[["用例","ChatGPT"]],"s":"央广网"},{"y":2023,"n":4,"t":"村超","d":"由「乡村足球超级联赛」缩略而成；2023 年 5 月 13 日贵州榕江「和美乡村足球超级联赛」开赛。","l":[["用例","村超"]],"s":"央广网"},{"y":2023,"n":5,"t":"特种兵式旅游","d":"文化和旅游消费持续复苏回暖下火遍全网的新型旅游方式，核心要义是用尽可能少的成本享受尽可能多的旅游资源。","l":[["用例","特种兵式旅游"]],"s":"央广网"},{"y":2023,"n":6,"t":"显眼包","d":"「显眼」指明显而容易被看到、因而引人注目，「包」用在动词、形容词后面指具有某种特点的人；原本略带「嫌弃」意味，如今褒扬意味明显，也可指同类中脱颖而出的事物。","l":[["用例","显眼包"]],"s":"央广网"},{"y":2023,"n":7,"t":"搭子","d":"就是「搭档」，方言里原指「一起打牌的人」；后使用范围扩大，一起从事某种活动的同伴皆泛称「搭子」，互动控制在满足特定需求的范围内，被视为一种无压力社交。","l":[["用例","搭子"]],"s":"央广网"},{"y":2023,"n":8,"t":"多巴胺××","d":"「多巴胺」是一种神经递质，「多巴胺穿搭」走红后引申出「快乐因子」的含义；从可视的色彩到不可视的抽象概念都能用，如「多巴胺景区」「多巴胺漫步」「多巴胺饮食」。","l":[["用例","多巴胺 ××"]],"s":"央广网"},{"y":2023,"n":9,"t":"情绪价值","d":"本为营销学概念，指顾客感知的情绪收益与情绪成本之差；如今用于描述人际关系，指一个人影响他人情绪的能力，给他人带来舒服、愉悦和稳定的情绪越多，情绪价值就越高。","l":[["用例","情绪价值"]],"s":"央广网"},{"y":2023,"n":10,"t":"质疑××，理解××，成为××","d":"出自社交平台对电视剧《爱情公寓》的解读，逐渐变成一个造句格式广泛流行，如「质疑父母，理解父母，成为父母」，呈现对认知对象从质疑到理解再到认同的过程。","l":[["用例","质疑 ××，理解 ××，成为 ××"]],"s":"央广网"},{"y":2024,"n":1,"t":"数智化","d":"数字化和智能化的融合体，即在数字化基础上引入自主学习、决策优化、预测分析等智能化高级技术。","l":[["用例","数智化"]],"s":"央视网"},{"y":2024,"n":2,"t":"智能向善","d":"指人工智能的发展必须有利于更好增进人类福祉，既推动产业变革和经济发展，又让社会更加美好，实现可持续发展。","l":[["原句","以人为本"]],"s":"央视网"},{"y":2024,"n":3,"t":"未来产业","d":"指由前沿技术驱动，具有战略性、引领性、颠覆性的前瞻性新兴产业，包括未来制造、未来信息、未来材料、未来能源、未来空间和未来健康等新赛道。","l":[["用例","未来产业"]],"s":"央视网"},{"y":2024,"n":4,"t":"city不city","d":"美国博主保保熊记录在中国旅游的短视频对话走红；「city」指时髦、洋气、现代化，也指刺激、开心的感觉。","l":[["原句","上海 city 不 city 啊？"]],"s":"央视网"},{"y":2024,"n":5,"t":"硬控","d":"「控」即控制，「硬控」即强行控制；最早来源于游戏中使玩家一定时间内无法操控角色的技能，后扩展为形容某事物让人无法转移视线和关注。","l":[["用例","硬控"]],"s":"央视网"},{"y":2024,"n":6,"t":"水灵灵地×××","d":"出自一位韩国女歌手展示照片拼贴画时说的话，网友纷纷效仿造句，可用于强调、突出，也可用于调侃、自嘲。","l":[["原句","我就这么水灵灵地在中间，周围都是可怕的姐姐们"]],"s":"央视网"},{"y":2024,"n":7,"t":"班味","d":"上班后因任务繁重、条件艰苦、关系复杂等表现出的眼神疲惫、面容憔悴、不修边幅等状态。","l":[["原句","一旦上过班，你的气质就会改变了"]],"s":"央视网"},{"y":2024,"n":8,"t":"松弛感","d":"「松弛」既可指不紧张，也可指不严格；如今的「松弛感」一般指面对压力时从容应对、善待自己、不慌张、不焦虑的心理状态。","l":[["用例","松弛感"]],"s":"央视网"},{"y":2024,"n":9,"t":"银发力量","d":"「银发」借指老年人，「银发力量」指老年群体在社会各个领域产生的不可忽视的力量；「银发浪潮」「银发市场」「银发经济」等「银发」族词语也不断发展壮大。","l":[["用例","银发力量"]],"s":"央视网"},{"y":2024,"n":10,"t":"小孩哥/小孩姐","d":"「小孩」泛指未成年人，「哥」「姐」用于非亲属关系一般是敬称；指在某方面具有过人才能的孩子，成年人自叹不如，便在「小孩」后加上表示敬意的「哥/姐」称呼他们。","l":[["用例","小孩哥 / 小孩姐"]],"s":"央视网"},{"y":2025,"n":1,"t":"韧性","d":"源自生态学术语，指「弹性」「恢复力」或「抗逆力」；2025 年榜单中用以见证经济与个体的抗风险力量。","l":[["原句","中国经济韧性强、潜力大、活力足"]],"s":"光明网"},{"y":2025,"n":2,"t":"具身智能","d":"指具有物理载体的智能体（如人形机器人），与「离身智能」（如 DeepSeek）相对；2025 年进入政府工作报告。","l":[["用例","具身智能"]],"s":"光明网"},{"y":2025,"n":3,"t":"苏超","d":"「江苏省城市足球联赛」的简称，2025 年国内最具热度的群众体育赛事之一。","l":[["用例","苏超"]],"s":"光明网"},{"y":2025,"n":4,"t":"赛博对账","d":"「赛博」是 cyber 一词的音译，意为与网络有关；「对账」比喻双方拿着各自的「生活账本」核对彼此的「数据」，以消除信息差带来的误解和偏见。2025 年初中美网民在社交平台的跨文化对话，打破了对彼此的刻板印象。","l":[["用例","赛博对账"]],"s":"光明网"},{"y":2025,"n":5,"t":"数字游民","d":"与共享办公空间和远程办公方式有关，指厌倦「996」和通勤压力、以远程工作与旅居生活为可能性的年轻人。","l":[["用例","数字游民"]],"s":"光明网"},{"y":2025,"n":6,"t":"谷子","d":"英文 goods（商品）的谐音，二次元圈内代指动漫、游戏等作品的周边产品；2025 年从小众圈层走向公开讨论。","l":[["用例","谷子"]],"s":"光明网"},{"y":2025,"n":7,"t":"预制××","d":"预制，义为「预先制作」。2025 年该词的流行与预制菜的公共话题密切相关，其后「预制」超越食品领域成为一个强大的隐喻，比喻被标准化、流程化、去个性化生产打造出来的人和事物，如「预制人」「预制内容」。","l":[["用例","预制 ××"]],"s":"光明网"},{"y":2025,"n":8,"t":"活人感","d":"指个人在社交媒体或日常生活中展现出的真实、生动的特质，给人一种「鲜活如生」的直观感受；其流行折射出智能时代人们对质朴的人情味和温暖的烟火气的深切向往。","l":[["用例","活人感"]],"s":"光明网"},{"y":2025,"n":9,"t":"××基础，××不基础","d":"由穿搭博主《基础款显贵公式》中「上身基础，下身就不基础」扩展为调侃日常生活的万能句式，通过「基础」与「不基础」的鲜明对比形成幽默反差，如「工资基础，消费不基础」。","l":[["用例","××基础，××不基础"]],"s":"光明网"},{"y":2025,"n":10,"t":"从从容容、游刃有余，匆匆忙忙、连滚带爬","d":"源自一段以夸张语调批评市政管理混乱的视频，被改编成歌曲《没出息》后走红；网友借以调侃理想状态与现实窘境的鲜明对比，以自嘲消解压力。","l":[["原句","从从容容、游刃有余，匆匆忙忙、连滚带爬"]],"s":"光明网"},{"y":2026,"n":1,"t":"词元","d":"译自 Token，指数据、信息或物理对象的最小处理单元；在大语言模型中是理解、处理、生成信息的最小语义单元。","l":[["用例","词元"],["用例","词元经济"]],"s":"光明日报"},{"y":2026,"n":2,"t":"手搓","d":"本义是用手把东西反复搓揉；如今强调全过程手工完成，而非 AI 模式化产出。","l":[["用例","手搓 PPT"],["用例","手搓海报"],["用例","手搓文案"],["用例","手搓汤圆"],["用例","手搓凉粉"]],"s":"光明日报"},{"y":2026,"n":3,"t":"××友好型","d":"源自 X-friendly 的意译，指制度、环境、设施、政策经专门设计，适配、便利、保障某一目标群体。","l":[["原句","老年友好型社区"],["原句","儿童友好型社会"],["原句","就业友好型发展方式"]],"s":"光明日报"},{"y":2026,"n":4,"t":"新大众××","d":"由「新大众文艺」平移到学术、历史、教育等领域，延伸出「新大众学术」「新大众历史」「新大众教育」等。","l":[["原句","繁荣互联网条件下新大众文艺"],["用例","新大众学术"],["用例","新大众历史"],["用例","新大众教育"]],"s":"光明日报"},{"y":2026,"n":5,"t":"夯爆了","d":"「夯」本义是砸地基、压实、夯实；「夯爆了」义为好到极致、强到极点、十分出彩，属程度极高的正面评价。","l":[["原句","央视舞美夯爆了"]],"s":"光明日报"},{"y":2026,"n":6,"t":"不烧心","d":"本指食物吃下后不反酸、胸口没有烧灼不适；引申出「靠谱、不踩雷、不闹心」，形容品质靠谱、让人安心的商品或服务。","l":[["原句","贵是贵点，但吃了不烧心"],["原句","万物皆可不烧心"]],"s":"光明日报"},{"y":2026,"n":7,"t":"中国购物开箱（China Haul）","d":"指海外博主在社交平台分享在中国购买各种商品并进行开箱展示；随免签、支付便利、退税改革而在海外社交平台广为流传。","l":[["用例","China Haul"],["用例","中国购物开箱"]],"s":"光明日报"},{"y":2026,"n":8,"t":"大结果","d":"原指将婚恋视为资源置换、一旦「成交」便视为拿到「大结果」；真正破圈流行是对这套「成功学」的价值解构，青年反向玩梗，把凑满外卖满减、准时拿工资、睡个好觉等微小安稳收获都戏称为「大结果」。","l":[["用例","大结果"]],"s":"光明日报"},{"y":2026,"n":9,"t":"一人公司","d":"译自 One Person Company，缩写为 OPC。法律层面指只有一个股东的公司，员工人数不受限；如今流行的「一人公司」指一个人借助 AI 智能体和自动化工具，以「单人＋AI 智能体＋数字工具」闭环完成公司业务的超级个体创业模式。","l":[["用例","一人公司"]],"s":"光明日报"},{"y":2026,"n":10,"t":"中式DNA觉醒","d":"缘起于修仙小说的「血脉觉醒」；把中国人的文化习惯、生活本能和审美偏好等比作刻在 DNA 里的密码。","l":[["原句","你的中式 DNA 觉醒了"],["用例","中式 DNA 觉醒"]],"s":"光明日报"}];
+const SOURCES=[[2016,[["《咬文嚼字》发布「2016年十大流行语」","中国作家网 / 文汇报"],["2016年十大流行语出炉","中国新闻网 / 新华社"],["2016十大流行语公布，「洪荒之力」等词语上榜","央广网"]]],[2017,[["2017年「十大流行语」发布，「不忘初心」居榜首","央广网 / 光明融媒"],["《咬文嚼字》发布2017年十大流行语，「不忘初心」位居榜首","人民网"]]],[2018,[["《咬文嚼字》公布2018年十大流行语","株洲日报"],["2018年「十大流行语」公布","央广网"]]],[2019,[["《咬文嚼字》公布2019年十大流行语：硬核、996等入选","中国作家网"],["区块链、硬核、柠檬精、我太难了……2019年十大流行语来了！","中国妇女网"],["从「柠檬精」到「我太难了」2019年十大流行语很「硬核」","邯郸日报社数字报"]]],[2020,[["那些年用过的网络流行语，你还记得吗？","人民日报客户端"],["「人民至上，生命至上」领衔，《咬文嚼字》公布2020年度十大流行语","人民日报客户端"]]],[2021,[["《咬文嚼字》编辑部发布「2021年十大流行语」","咬文嚼字（官方公众号）"],["《咬文嚼字》发布今年十大流行语","人民网"]]],[2022,[["拿捏了！《咬文嚼字》发布2022十大流行语","中国作家网"]]],[2023,[["2023年十大流行语发布","央广网"],["2023年十大流行语发布","人民日报客户端"]]],[2024,[["《咬文嚼字》发布年度十大流行语，「硬控」「班味」等上榜","央视网"],["2024年「十大流行语」发布","人民日报客户端"]]],[2025,[["智能时代加速汉语词库更新，今年的十大流行语，充满「活人感」与「科技味」","光明网"],["你看「苏超」、吃「谷子」吗","上观新闻"],["「匆匆忙忙连滚带爬」上榜，《咬文嚼字》公布2025年度十大流行语","中国搜索"],["《咬文嚼字》编辑部发布「2025年十大流行语」","咬文嚼字（官方公众号）"]]],[2026,[["2026年十大流行语发布","光明日报"],["2026年十大流行语发布！「词元、手搓、不烧心、大结果」等入选","光明网"],["《咬文嚼字》发布2026年十大流行语","中国教育新闻网"]]]];
+const STATS={"total":110,"years":11,"per_year":10,"origin":37,"use":75,"both":2,"pattern":10,"origin_lines":40,"use_lines":83,"origin_by_year":{"2016":4,"2017":2,"2018":4,"2019":3,"2020":1,"2021":7,"2022":3,"2023":2,"2024":4,"2025":2,"2026":5},"longest":"从从容容、游刃有余，匆匆忙忙、连滚带爬","longest_len":19};
+const LEADS={"2016":["我已经用尽洪荒之力啦","洪荒之力","原句"],"2017":["不忘初心，方得始终","不忘初心","原句"],"2018":["构建「人类命运共同体」","命运共同体","原句"],"2019":["文明因交流而多彩，文明因互鉴而丰富","文明互鉴","原句"],"2020":["人民至上，生命至上","人民至上，生命至上","用例"],"2021":["小康不小康，关键看老乡","小康","原句"],"2022":["烟火气是家人团坐，灯火可亲；烟火气是国泰民丰，岁月安好","烟火气","原句"],"2023":["正是人民的双向奔赴，让中美关系一次次从低谷重回正道","双向奔赴","原句"],"2024":["上海 city 不 city 啊？","city不city","原句"],"2025":["从从容容、游刃有余，匆匆忙忙、连滚带爬","从从容容、游刃有余，匆匆忙忙、连滚带爬","原句"],"2026":["你的中式 DNA 觉醒了","中式DNA觉醒","原句"]};
+const YEARS=SOURCES.map(s=>s[0]);
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+const reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ---------- 年份刻度 ---------- */
+let railLock=null, railLockUntil=0;
+$("#rail").innerHTML=YEARS.map(y=>`<button type="button" data-y="${y}">${y}</button>`).join("");
+$("#rail").addEventListener("click",e=>{
+ const b=e.target.closest("button[data-y]"); if(!b)return;
+ railLock=reduce?null:b.dataset.y; railLockUntil=performance.now()+2600;
+ setActive(b.dataset.y);
+ const el=document.getElementById("y"+b.dataset.y); if(el)el.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});
+});
+
+/* ---------- 编年长卷 ---------- */
+$("#chapters").innerHTML=YEARS.map(y=>{
+ const rows=DATA.filter(d=>d.y===y);
+ const lead=LEADS[y];
+ const cards=rows.map(d=>{
+  const i=DATA.indexOf(d), first=d.l[0];
+  return `<article class="card reveal" data-id="${i}">
+    <div class="no">No.${String(d.n).padStart(2,"0")}</div>
+    <div class="t">${esc(d.t)}</div>
+    <div class="d">${esc(d.d)}</div>
+    <div class="q"><span class="k">${esc(first[0])}</span><span>${esc(first[1])}${d.l.length>1?` <span style="color:var(--gold)">+${d.l.length-1}</span>`:""}</span><span class="more">档案 →</span></div>
+   </article>`;
+ }).join("");
+ return `<div class="chapter" id="y${y}" data-y="${y}">
+   <div class="year-watermark">${y}</div>
+   <div class="ch-top">
+    <div><div class="ch-year">${y}<small>ANNUAL LIST · ${String(YEARS.indexOf(y)+1).padStart(2,"0")} / ${YEARS.length}</small></div>
+     <div class="ch-meta">共 10 条 · 主要依据 ${esc(rows[0].s)}</div></div>
+    <div><div class="lead"><span class="lab">年度摘句 · ${esc(lead[2])}</span><q>${esc(lead[0])}</q><span class="from">— ${y} · ${esc(lead[1])}</span></div>
+     <div class="cards">${cards}</div></div>
+   </div>
+  </div>`;
+}).join("");
+
+/* ---------- 词条总库 ---------- */
+$("#chips").innerHTML=[["all","全部年份"],...YEARS.map(y=>[String(y),String(y)])]
+ .map(([v,l],i)=>`<button class="chip${i===0?" on":""}" type="button" data-f="${v}">${l}</button>`).join("");
+let filter="all", query="";
+function hl(text,q){
+ const frag=document.createDocumentFragment();
+ if(!q){frag.appendChild(document.createTextNode(text));return frag;}
+ const low=text.toLowerCase(), needle=q.toLowerCase(); let p=0,at;
+ while((at=low.indexOf(needle,p))!==-1){
+  if(at>p)frag.appendChild(document.createTextNode(text.slice(p,at)));
+  const m=document.createElement("mark");m.textContent=text.slice(at,at+needle.length);frag.appendChild(m);
+  p=at+needle.length;
+ }
+ frag.appendChild(document.createTextNode(text.slice(p)));
+ return frag;
+}
+function match(d,q){
+ if(!q)return true;
+ const hay=[d.t,d.d,...d.l.map(x=>x[1]),String(d.y)].join(" ").toLowerCase();
+ return hay.includes(q.toLowerCase());
+}
+function renderRows(){
+ const list=DATA.map((d,i)=>({d,i})).filter(({d})=> (filter==="all"||String(d.y)===filter) && match(d,query));
+ $("#cnt").textContent=list.length;
+ $("#hint").textContent=query?`检索：${query}`:`按 / 快速检索`;
+ if(!list.length){$("#rows").innerHTML=`<div class="empty">未检索到相符的词条，换个词试试。</div>`;return;}
+ const box=$("#rows"); box.innerHTML="";
+ const frag=document.createDocumentFragment();
+ list.forEach(({d,i})=>{
+  const el=document.createElement("div"); el.className="row"; el.dataset.id=i;
+  const y=document.createElement("span");y.className="ry";y.textContent=d.y+" · "+String(d.n).padStart(2,"0");
+  const c=document.createElement("div");
+  const t=document.createElement("div");t.className="rt";t.appendChild(hl(d.t,query));
+  const dd=document.createElement("div");dd.className="rd";dd.appendChild(hl(d.d,query));
+  c.appendChild(t);c.appendChild(dd);el.appendChild(y);el.appendChild(c);frag.appendChild(el);
+ });
+ box.appendChild(frag);
+}
+$("#chips").addEventListener("click",e=>{
+ const b=e.target.closest(".chip");if(!b)return;
+ filter=b.dataset.f;
+ document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c===b));
+ renderRows();
+});
+$("#q").addEventListener("input",e=>{query=e.target.value.trim();renderRows();});
+renderRows();
+
+/* ---------- 词语星图 ---------- */
+$("#wordmap").innerHTML=YEARS.map(y=>{
+ const rows=DATA.filter(d=>d.y===y);
+ const spans=rows.map(d=>{
+  const i=DATA.indexOf(d);
+  const size=Math.max(12,Math.min(25,12+(d.t.length-2)*1.15));
+  return `<span data-id="${i}" data-y="${y}" style="font-size:${size.toFixed(1)}px">${esc(d.t)}</span>`;
+ }).join("");
+ return `<div class="wcol" data-y="${y}"><h4>${y} / 10</h4><div class="wy">${spans}</div></div>`;
+}).join("");
+$("#wordmap").addEventListener("mouseover",e=>{
+ const s=e.target.closest("span[data-y]"); if(!s)return;
+ document.querySelectorAll(".wcol").forEach(c=>c.classList.toggle("active",c.dataset.y===s.dataset.y));
+});
+$("#wordmap").addEventListener("mouseleave",()=>document.querySelectorAll(".wcol").forEach(c=>c.classList.remove("active")));
+
+/* ---------- 切片观察 ---------- */
+const ic=[
+ [STATS.total,"条","收录词条","十一个年度，每年十条"],
+ [STATS.origin,"条","含「原句」的词条","含至少一条原句标注"],
+ [STATS.use,"条","含「用例」的词条","含至少一条用例标注"],
+ [STATS.both,"条","两类兼有的词条","同一词条下原句与用例并见"],
+ [STATS.pattern,"条","含可替换标记的词形","词形中含 ××、XX 等标记"],
+ [STATS.origin_lines+STATS.use_lines,"处","例句与用例合计","逐条逐项计数"],
+];
+$("#icards").innerHTML=ic.map(([v,u,t,s])=>`<div class="icard"><b>${v}<i>${u}</i></b><p>${t}</p><small>${s}</small></div>`).join("");
+const maxV=Math.max(...YEARS.map(y=>STATS.origin_by_year[y]),1);
+$("#bars").innerHTML=YEARS.map(y=>{
+ const v=STATS.origin_by_year[y], h=Math.round(v/maxV*100);
+ return `<div class="bar" title="${y} 年：${v} 条"><div class="v">${v}</div><div class="b" style="height:${h}%"></div><div class="y">${String(y).slice(2)}</div></div>`;
+}).join("");
+$("#longestText").textContent=STATS.longest;
+
+/* ---------- 来源索引 ---------- */
+$("#srcgrid").innerHTML=SOURCES.map(([y,items])=>`<div class="src"><div class="sy">${y}</div><ul>${items.map(([t,m])=>`<li>${esc(t)}<em>${esc(m)}</em></li>`).join("")}</ul></div>`).join("");
+
+/* ---------- 词条档案 ---------- */
+let cur=-1;
+function openDrawer(i){
+ if(i<0||i>=DATA.length)return; cur=i;
+ const d=DATA[i];
+ $("#dwBody").innerHTML=`
+  <div class="dw-no">${d.y} · No.${String(d.n).padStart(2,"0")} · 官方发布顺序</div>
+  <div class="dw-t">${esc(d.t)}</div>
+  <div class="dw-sub">《咬文嚼字》${d.y} 年十大流行语</div>
+  <div class="dw-sec"><h5>释义</h5><p>${esc(d.d)}</p></div>
+  <div class="dw-sec"><h5>原句 / 用例</h5>${d.l.map(([k,v])=>`<div class="dw-line"><span class="k">${esc(k)}</span>${esc(v)}</div>`).join("")}</div>
+  <div class="dw-src">该年主要依据：${esc(d.s)}<br>${d.y} 年来源索引所列发布稿与权威媒体转载</div>
+  <div class="dw-nav"><button type="button" id="prevBtn" ${i===0?"disabled":""}>← 上一条</button><button type="button" id="nextBtn" ${i===DATA.length-1?"disabled":""}>下一条 →</button></div>`;
+ $("#mask").classList.add("on");$("#drawer").classList.add("on");
+ document.body.style.overflow="hidden";$("#closeBtn").focus();
+}
+function closeDrawer(){cur=-1;$("#mask").classList.remove("on");$("#drawer").classList.remove("on");document.body.style.overflow="";}
+document.addEventListener("click",e=>{
+ const c=e.target.closest("[data-id]");
+ if(c){openDrawer(Number(c.dataset.id));return;}
+ if(e.target.closest("#closeBtn")){closeDrawer();return;}
+ if(e.target.closest("#prevBtn")&&cur>0){openDrawer(cur-1);return;}
+ if(e.target.closest("#nextBtn")&&cur<DATA.length-1){openDrawer(cur+1);return;}
+});
+$("#mask").addEventListener("click",closeDrawer);
+document.addEventListener("keydown",e=>{
+ if(e.key==="Escape"){if(cur>=0)closeDrawer();else if(document.activeElement===$("#q")){ $("#q").value="";query="";renderRows();$("#q").blur(); } }
+ if(e.key==="/"&&document.activeElement!==$("#q")&&cur<0){e.preventDefault();$("#q").focus();}
+ if(cur>=0&&(e.key==="ArrowLeft"||e.key==="ArrowRight")){
+  const n=cur+(e.key==="ArrowRight"?1:-1);
+  if(n>=0&&n<DATA.length){e.preventDefault();openDrawer(n);}
+ }
+});
+
+/* ---------- 滚动联动 ---------- */
+const railBtns=[...document.querySelectorAll("#rail button")];
+let activeYear=null;
+function setActive(y){
+ if(activeYear===String(y))return;
+ activeYear=String(y);
+ railBtns.forEach(b=>b.classList.toggle("on",b.dataset.y===activeYear));
+ $("#navYear").textContent=y+" 年";
+ const b=railBtns.find(x=>x.dataset.y===activeYear);
+ if(b){const p=$("#rail");const l=b.offsetLeft-p.clientWidth/2+b.clientWidth/2;
+  if(Math.abs(p.scrollLeft-l)>60)p.scrollTo({left:l,behavior:reduce?"auto":"smooth"});}
+}
+if("IntersectionObserver" in window){
+ const io=new IntersectionObserver(es=>{
+  es.forEach(en=>{if(en.isIntersecting&&railLock===null)setActive(en.target.dataset.y);});
+ },{rootMargin:"-30% 0px -60% 0px",threshold:0});
+ document.querySelectorAll(".chapter").forEach(c=>io.observe(c));
+ const ro=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)en.target.classList.add("in");}),{rootMargin:"0px 0px -8% 0px",threshold:.05});
+ document.querySelectorAll(".reveal").forEach(el=>ro.observe(el));
+}else{document.querySelectorAll(".reveal").forEach(el=>el.classList.add("in"));setActive(YEARS[0]);}
+setActive(YEARS[0]);
+
+/* 章节导航联动 */
+const links=[...document.querySelectorAll("#navlinks a")];
+const secIds=["chronicle","corpus","starmap","insights","sources"];
+function syncChrome(){
+ if(railLock!==null){
+  const el=document.getElementById("y"+railLock);
+  if(!el||Math.abs(el.getBoundingClientRect().top-140)<8||performance.now()>railLockUntil)railLock=null;
+ }
+ let best=null,d=Infinity;
+ secIds.forEach(id=>{
+  const el=document.getElementById(id);if(!el)return;
+  const dist=Math.abs(el.getBoundingClientRect().top-160);
+  if(dist<d){d=dist;best=id;}
+ });
+ links.forEach(a=>a.classList.toggle("on",d<420&&a.getAttribute("href")==="#"+best));
+ const r=document.getElementById("chronicle").getBoundingClientRect();
+ if("IntersectionObserver" in window&&railLock===null&&(r.bottom<170||r.top>window.innerHeight-170)){
+  if(activeYear!==null){activeYear=null;railBtns.forEach(b=>b.classList.remove("on"));$("#navYear").textContent="2016—2026";}
+ }
+}
+window.addEventListener("scroll",syncChrome,{passive:true});
+syncChrome();
+
+/* ---------- 主题 / 数字 / 回顶 ---------- */
+$("#themeBtn").addEventListener("click",()=>{
+ const light=document.body.classList.toggle("light");
+ $("#themeBtn").textContent=light?"墨色":"纸色";
+ try{localStorage.setItem("chronicle-theme",light?"light":"dark");}catch(err){}
+});
+try{if(localStorage.getItem("chronicle-theme")==="light"){document.body.classList.add("light");$("#themeBtn").textContent="墨色";}}catch(err){}
+document.querySelectorAll("[data-count]").forEach(el=>{
+ const target=Number(el.dataset.count);
+ if(reduce){el.textContent=target;return;}
+ let n=0;const step=Math.max(1,Math.ceil(target/28));
+ const tm=setInterval(()=>{n+=step;if(n>=target){n=target;clearInterval(tm);}el.textContent=n;},26);
+});
+const topBtn=$("#topBtn");
+window.addEventListener("scroll",()=>{topBtn.classList.toggle("on",window.scrollY>700);},{passive:true});
+topBtn.addEventListener("click",()=>window.scrollTo({top:0,behavior:reduce?"auto":"smooth"}));
+</script>
+</body>
+</html>
